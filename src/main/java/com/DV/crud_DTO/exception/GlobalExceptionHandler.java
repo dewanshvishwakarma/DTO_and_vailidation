@@ -7,7 +7,6 @@ import org.springframework.web.bind.annotation.RestControllerAdvice;
 
 //@RestControllerAdvice is an annotation in Spring Boot used to handle exceptions globally across all REST controllers.
 
-
 @RestControllerAdvice
 public class GlobalExceptionHandler {
 
