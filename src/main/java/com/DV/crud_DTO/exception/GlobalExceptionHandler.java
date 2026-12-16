@@ -23,4 +23,12 @@ public class GlobalExceptionHandler {
                 .body(not.getMessage());
     }
 
+
+    @ExceptionHandler(DuplicateResourceException.class)
+    public ResponseEntity<String> HandleDuplicate(DuplicateResourceException dup){
+        return ResponseEntity
+                .status(HttpStatus.CONFLICT)
+                .body(dup.getMessage());
+    }
+
 }
